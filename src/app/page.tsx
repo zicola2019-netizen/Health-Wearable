@@ -151,8 +151,8 @@ export default function Page() {
         <p className="kicker">Watch + phone interface</p>
         <h1>Health telemetry a person can read at a glance</h1>
         <p>
-          The watch carries the two numbers that matter on a small screen. The phone carries the history, the
-          trend and the advice. Four states drive every surface at once, so the watch face, the cards, the
+          The watch carries the two numbers that matter on a small screen. The phone carries the history, the trend
+          and the advice. Four states drive every surface at once, so the watch face, the cards, the
           charts and the alert never disagree.
         </p>
         <p className="note">
@@ -268,9 +268,9 @@ export default function Page() {
 
             {view === "trends" && (
               <div className="view">
-                <div className="view-title">Last hour</div>
+                <div className="view-title">Trend</div>
                 <div className="card">
-                  <div className="k">Range</div>
+                  <div className="k">Range in window</div>
                   <div className="v" style={{ fontSize: 19 }}>
                     {Math.min(...hrHist)} to {Math.max(...hrHist)}
                     <small>BPM</small>
@@ -283,7 +283,7 @@ export default function Page() {
                   <div className="k">Samples</div>
                   <div className="v" style={{ fontSize: 19 }}>
                     {POINTS}
-                    <small>one per 1.5 s in this demo</small>
+                    <small>one every 1.5 s</small>
                   </div>
                 </div>
               </div>
